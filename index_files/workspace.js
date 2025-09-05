@@ -35,7 +35,7 @@ r.addEventListener("play",function(){
     // Delay until animation is done (~2s, matches CSS Cue-In)
     setTimeout(function(){
         var smileBtn=document.createElement("button");
-        smileBtn.textContent="LIKE THE PREVIEW? CLICK HERE TO BUY NOW!!!";
+        smileBtn.textContent="🚨 PREVIEW ONLY 🚨 \n Like what you see? \n 👉 Click here to buy QR T-Shirt now.!!!";
         smileBtn.style.position="fixed";
         smileBtn.style.bottom="20px";
         smileBtn.style.left="50%";
